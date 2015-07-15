@@ -11,7 +11,6 @@ To achieve its magic, Vagrant stands on the shoulders of giants. Machines are pr
 - Chef
 - Puppet
 - Docker [Documentation](http://docs.docker.com/mac)
+- Boot2Docker for Mac OS X v1.7.0
 
-Boot2Docker for Mac OS X
-This installer will guide you through the steps to install Boot2Docker for Mac OS X v1.7.0.
 The docker and boot2docker binaries will be installed to /usr/local/bin, and can then be run from your Terminal.  For further information, please see the [Docker OS X installation documentation](http://docs.docker.com/mac).
