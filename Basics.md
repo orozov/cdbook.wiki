@@ -1,4 +1,4 @@
-Tools:
+Infrastructure Tools
 - Virtual Box 
 - Vagrant [Download](http://www.vagrantup.com/downloads) and 
 [Documentation](http://docs.vagrantup.com/v2/)
