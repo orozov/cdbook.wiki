@@ -10,3 +10,4 @@ To achieve its magic, Vagrant stands on the shoulders of giants. Machines are pr
 
 - Chef
 - Puppet
+- Docker [Documentation](http://docs.docker.com)
