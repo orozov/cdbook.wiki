@@ -3,16 +3,15 @@ Tools:
 - Vagrant [Download](http://www.vagrantup.com/downloads) and 
 [Documentation](http://docs.vagrantup.com/v2/)
 
-Vagrant provides easy to configure, reproducible, and portable work environments built on top of industry-standard technology and controlled by a single consistent workflow to help maximize the productivity and flexibility of you and your team.
+    - Vagrant provides easy to configure, reproducible, and portable work environments built on top of industry-standard technology and controlled by a single consistent workflow to help maximize the productivity and flexibility of you and your team.
 
-To achieve its magic, Vagrant stands on the shoulders of giants. Machines are provisioned on top of VirtualBox, VMware, AWS, or any other provider. Then, industry-standard provisioning tools such as shell scripts, Chef, or Puppet, can be used to automatically install and configure software on the machine.
+    - To achieve its magic, Vagrant stands on the shoulders of giants. Machines are provisioned on top of VirtualBox, VMware, AWS, or any other provider. Then, industry-standard provisioning tools such as shell scripts, Chef, or Puppet, can be used to automatically install and configure software on the machine.
 
 
 - Chef
 - Puppet
 - Docker [Documentation](http://docs.docker.com/mac)
 - Boot2Docker for Mac OS X v1.7.0
-
     - Quick-Start: Run Boot2Docker (located in Applications), which will open a terminal window. Then, start a test container with: docker run hello-world
     - To save and share container images, automate workflows, and more sign-up for a free Docker Hub account.
     - You can upgrade your existing Boot2Docker VM without data loss by running:  boot2docker upgrade
