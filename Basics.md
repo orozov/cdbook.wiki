@@ -11,6 +11,9 @@ Infrastructure Tools
 - Chef
 - Puppet
 - Docker [Documentation](http://docs.docker.com/mac)
+    
+    Because Docker relies on Linux-specific features, you can’t run Docker natively in OS X. Instead, you must install the Boot2Docker application. The application installs a VirtualBox Virtual Machine (VM), Docker itself, and the Boot2Docker management tool. These three things allow you to run Docker on Mac OS X.
+
 - Boot2Docker for Mac OS X v1.7.0
     - Quick-Start: Run Boot2Docker (located in Applications), which will open a terminal window. Then, start a test container with: docker run hello-world
     - To save and share container images, automate workflows, and more sign-up for a free Docker Hub account.
